@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T09:13:22+00:00",
+  "title": "Design System: Home Painters Pro Reviews",
+  "extensions": {
+    "colorMeta": {
+      "primed-wall": {
+        "role": "neutral",
+        "displayName": "Primed Wall",
+        "canonical": "oklch(96.2% 0.005 118)",
+        "tonalRamp": [
+          "oklch(15% 0.003 118)",
+          "oklch(26% 0.003 118)",
+          "oklch(37% 0.004 118)",
+          "oklch(48% 0.005 118)",
+          "oklch(59% 0.005 118)",
+          "oklch(70% 0.004 118)",
+          "oklch(82% 0.004 118)",
+          "oklch(95% 0.003 118)"
+        ]
+      },
+      "primed-wall-shade": {
+        "role": "neutral",
+        "displayName": "Primed Wall Shade",
+        "canonical": "oklch(93.5% 0.008 114)",
+        "tonalRamp": [
+          "oklch(15% 0.004 114)",
+          "oklch(26% 0.005 114)",
+          "oklch(37% 0.006 114)",
+          "oklch(48% 0.007 114)",
+          "oklch(59% 0.008 114)",
+          "oklch(70% 0.007 114)",
+          "oklch(82% 0.005 114)",
+          "oklch(95% 0.004 114)"
+        ]
+      },
+      "charcoal-ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Ink",
+        "canonical": "oklch(25.9% 0.013 258)",
+        "tonalRamp": [
+          "oklch(15% 0.006 258)",
+          "oklch(26% 0.008 258)",
+          "oklch(37% 0.010 258)",
+          "oklch(48% 0.012 258)",
+          "oklch(59% 0.012 258)",
+          "oklch(70% 0.010 258)",
+          "oklch(82% 0.008 258)",
+          "oklch(95% 0.006 258)"
+        ]
+      },
+      "pencil-grey": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(42.4% 0.014 141)",
+        "tonalRamp": [
+          "oklch(15% 0.007 141)",
+          "oklch(26% 0.009 141)",
+          "oklch(37% 0.011 141)",
+          "oklch(48% 0.013 141)",
+          "oklch(59% 0.013 141)",
+          "oklch(70% 0.011 141)",
+          "oklch(82% 0.009 141)",
+          "oklch(95% 0.007 141)"
+        ]
+      },
+      "painters-tape-blue": {
+        "role": "secondary",
+        "displayName": "Painter's Tape Blue",
+        "canonical": "oklch(70.7% 0.120 244)",
+        "tonalRamp": [
+          "oklch(15% 0.059 244)",
+          "oklch(26% 0.076 244)",
+          "oklch(37% 0.093 244)",
+          "oklch(48% 0.110 244)",
+          "oklch(59% 0.114 244)",
+          "oklch(70% 0.097 244)",
+          "oklch(82% 0.079 244)",
+          "oklch(95% 0.059 244)"
+        ]
+      },
+      "tape-sheen": {
+        "role": "secondary",
+        "displayName": "Tape Sheen",
+        "canonical": "oklch(77.1% 0.095 242)",
+        "tonalRamp": [
+          "oklch(15% 0.046 242)",
+          "oklch(26% 0.060 242)",
+          "oklch(37% 0.073 242)",
+          "oklch(48% 0.086 242)",
+          "oklch(59% 0.090 242)",
+          "oklch(70% 0.077 242)",
+          "oklch(82% 0.062 242)",
+          "oklch(95% 0.046 242)"
+        ]
+      },
+      "deep-swatch-green": {
+        "role": "primary",
+        "displayName": "Deep Swatch Green",
+        "canonical": "oklch(43.9% 0.060 165)",
+        "tonalRamp": [
+          "oklch(15% 0.030 165)",
+          "oklch(26% 0.038 165)",
+          "oklch(37% 0.047 165)",
+          "oklch(48% 0.055 165)",
+          "oklch(59% 0.057 165)",
+          "oklch(70% 0.049 165)",
+          "oklch(82% 0.040 165)",
+          "oklch(95% 0.030 165)"
+        ]
+      },
+      "second-coat-green": {
+        "role": "primary",
+        "displayName": "Second Coat Green",
+        "canonical": "oklch(38.6% 0.053 165)",
+        "tonalRamp": [
+          "oklch(15% 0.026 165)",
+          "oklch(26% 0.033 165)",
+          "oklch(37% 0.041 165)",
+          "oklch(48% 0.048 165)",
+          "oklch(59% 0.050 165)",
+          "oklch(70% 0.043 165)",
+          "oklch(82% 0.035 165)",
+          "oklch(95% 0.026 165)"
+        ]
+      },
+      "drop-cloth": {
+        "role": "tertiary",
+        "displayName": "Drop Cloth",
+        "canonical": "oklch(85.9% 0.025 86)",
+        "tonalRamp": [
+          "oklch(15% 0.012 86)",
+          "oklch(26% 0.016 86)",
+          "oklch(37% 0.019 86)",
+          "oklch(48% 0.022 86)",
+          "oklch(59% 0.023 86)",
+          "oklch(70% 0.020 86)",
+          "oklch(82% 0.016 86)",
+          "oklch(95% 0.012 86)"
+        ]
+      },
+      "drop-cloth-ink": {
+        "role": "tertiary",
+        "displayName": "Drop Cloth Ink",
+        "canonical": "oklch(33.4% 0.015 85)",
+        "tonalRamp": [
+          "oklch(15% 0.007 85)",
+          "oklch(26% 0.009 85)",
+          "oklch(37% 0.011 85)",
+          "oklch(48% 0.013 85)",
+          "oklch(59% 0.014 85)",
+          "oklch(70% 0.012 85)",
+          "oklch(82% 0.010 85)",
+          "oklch(95% 0.007 85)"
+        ]
+      },
+      "band-condo-grey": {
+        "role": "tertiary",
+        "displayName": "Condo Grey",
+        "canonical": "oklch(87.0% 0.010 213)",
+        "tonalRamp": [
+          "oklch(15% 0.005 213)",
+          "oklch(26% 0.006 213)",
+          "oklch(37% 0.008 213)",
+          "oklch(48% 0.009 213)",
+          "oklch(59% 0.010 213)",
+          "oklch(70% 0.008 213)",
+          "oklch(82% 0.007 213)",
+          "oklch(95% 0.005 213)"
+        ]
+      },
+      "band-house-sage": {
+        "role": "tertiary",
+        "displayName": "House Sage",
+        "canonical": "oklch(86.1% 0.028 128)",
+        "tonalRamp": [
+          "oklch(15% 0.014 128)",
+          "oklch(26% 0.017 128)",
+          "oklch(37% 0.021 128)",
+          "oklch(48% 0.025 128)",
+          "oklch(59% 0.026 128)",
+          "oklch(70% 0.022 128)",
+          "oklch(82% 0.018 128)",
+          "oklch(95% 0.014 128)"
+        ]
+      },
+      "band-repeat-clay": {
+        "role": "tertiary",
+        "displayName": "Repeat Clay",
+        "canonical": "oklch(86.1% 0.032 60)",
+        "tonalRamp": [
+          "oklch(15% 0.016 60)",
+          "oklch(26% 0.020 60)",
+          "oklch(37% 0.025 60)",
+          "oklch(48% 0.029 60)",
+          "oklch(59% 0.030 60)",
+          "oklch(70% 0.026 60)",
+          "oklch(82% 0.021 60)",
+          "oklch(95% 0.016 60)"
+        ]
+      },
+      "band-more-cream": {
+        "role": "tertiary",
+        "displayName": "More Cream",
+        "canonical": "oklch(89.4% 0.033 92)",
+        "tonalRamp": [
+          "oklch(15% 0.016 92)",
+          "oklch(26% 0.021 92)",
+          "oklch(37% 0.026 92)",
+          "oklch(48% 0.030 92)",
+          "oklch(59% 0.031 92)",
+          "oklch(70% 0.027 92)",
+          "oklch(82% 0.022 92)",
+          "oklch(95% 0.016 92)"
+        ]
+      },
+      "note-paper": {
+        "role": "neutral",
+        "displayName": "Note Paper",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(37% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(59% 0 0)",
+          "oklch(70% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The H1 only, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Group headings in painted bands, uppercase."
+      },
+      "headline-close": {
+        "displayName": "Closing headline",
+        "purpose": "The drop-cloth closing heading."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Reviewer names (links to their Google Maps profiles), uppercase."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Review text and all reading copy, max 68ch."
+      },
+      "body-intro": {
+        "displayName": "Intro",
+        "purpose": "Hero intro in Pencil Grey, max 58ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Review dates and the index label, uppercase."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Swatch and call link, uppercase."
+      },
+      "marker": {
+        "displayName": "Marker",
+        "purpose": "Text written on tape, and nowhere else."
+      }
+    },
+    "shadows": [
+      {
+        "name": "taped-note",
+        "value": "0 1px 2px rgba(32,36,42,.08), 0 14px 34px rgba(32,36,42,.12)",
+        "purpose": "Paper notes taped to the wall."
+      },
+      {
+        "name": "tape",
+        "value": "0 1px 0 #7dbcec inset, 0 2px 4px rgba(32,36,42,.14)",
+        "purpose": "Tape sheen and contact shadow."
+      },
+      {
+        "name": "swatch",
+        "value": "0 2px 6px rgba(32,36,42,.18)",
+        "purpose": "The painted swatch at rest."
+      },
+      {
+        "name": "swatch-hover",
+        "value": "0 4px 12px rgba(32,36,42,.24)",
+        "purpose": "The swatch on hover."
+      },
+      {
+        "name": "tape-lifted",
+        "value": "0 10px 18px rgba(32,36,42,.22)",
+        "purpose": "First frame of the tape press animation only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Every transition and animation on the page."
+      },
+      {
+        "name": "band-paint",
+        "value": "clip-path inset(0 0 100% 0) to inset(0), 0.9s",
+        "purpose": "A group band reveals top to bottom on entering view."
+      },
+      {
+        "name": "tape-press",
+        "value": "translateY(-10px) rotate(-9deg) to rotate(-4deg), 0.6s, 0.45s delay",
+        "purpose": "The group tape pin presses onto the wall after the band paints."
+      },
+      {
+        "name": "swatch-second-coat",
+        "value": "background-size 0% to 100%, 0.45s",
+        "purpose": "Hover: a darker coat rolls on from the left."
+      },
+      {
+        "name": "index-mark",
+        "value": "background and height, 0.25s",
+        "purpose": "The review-index tick for the review in view."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Disables band, tape and swatch motion and smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-hero",
+        "value": "1000px"
+      },
+      {
+        "name": "stack-groups",
+        "value": "820px"
+      },
+      {
+        "name": "hide-index",
+        "value": "600px"
+      },
+      {
+        "name": "small-phone",
+        "value": "480px"
+      }
+    ],
+    "tornEdgeMask": {
+      "left": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\")",
+      "right": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\")",
+      "mask": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat",
+      "purpose": "Torn ends on every tape strip: an 8px zigzag polygon per end, stretched to the strip height, solid centre calc(100% - 15px)."
+    },
+    "wallTexture": "repeating-linear-gradient(90deg,rgba(255,255,255,0) 0,rgba(255,255,255,.2) 160px,rgba(255,255,255,0) 320px,rgba(255,255,255,0) 520px),repeating-linear-gradient(90deg,rgba(32,36,42,0) 0,rgba(32,36,42,.016) 250px,rgba(32,36,42,0) 470px,rgba(32,36,42,0) 740px)",
+    "clothTexture": "repeating-linear-gradient(0deg,rgba(58,54,46,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 3px)"
+  },
+  "components": [
+    {
+      "name": "Tape label",
+      "kind": "chip",
+      "refersTo": "tape-label",
+      "description": "Blue painter's tape with torn ends and marker text: the only label on the wall (the hero rating).",
+      "html": "<span class=\"ds-tape\">5 out of 5 · 24 Google reviews</span>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-tape{display:inline-block;background:#58a8e6;color:#20242a;font:400 1.2rem/1 \"Permanent Marker\",\"Barlow Condensed\",sans-serif;padding:.55em 1.1em .5em;transform:rotate(-1.5deg);box-shadow:0 1px 0 #7dbcec inset,0 2px 4px rgba(32,36,42,.14);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat}"
+    },
+    {
+      "name": "Painted swatch (primary button)",
+      "kind": "button",
+      "refersTo": "button-swatch",
+      "description": "The quote action: a flat block of deep green paint with a cut-in line; a second coat rolls on from the left on hover.",
+      "html": "<a class=\"ds-swatch\" href=\"#\">Get a painting quote</a>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-swatch{display:inline-flex;align-items:center;gap:.6em;color:#fff;text-decoration:none;font:600 1.3rem/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.95em 1.4em;box-shadow:0 2px 6px rgba(32,36,42,.18);background:linear-gradient(#264d3d,#264d3d) left/0% 100% no-repeat,#2f5d4a;outline:1px solid rgba(255,255,255,.22);outline-offset:-5px;transition:background-size .45s cubic-bezier(.16,1,.3,1),box-shadow .2s}.ds-swatch:hover{background-size:100% 100%;box-shadow:0 4px 12px rgba(32,36,42,.24)}.ds-swatch:focus-visible{outline:3px solid #58a8e6;outline-offset:3px}"
+    },
+    {
+      "name": "Call link (secondary action)",
+      "kind": "button",
+      "refersTo": "link-call",
+      "description": "The second action: plain condensed caps with a stroked phone icon, never a filled button.",
+      "html": "<a class=\"ds-call\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z\"/></svg>Call (416) 875-8706</a>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-call{display:inline-flex;align-items:center;gap:.5em;color:#20242a;font:600 1.15rem/1 \"Barlow Condensed\",\"Arial Narrow\",sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none}.ds-call svg{width:1.1em;height:1.1em}.ds-call:hover{color:#2f5d4a}.ds-call:focus-visible{outline:3px solid #58a8e6;outline-offset:3px}"
+    },
+    {
+      "name": "Taped note with review",
+      "kind": "card",
+      "refersTo": "taped-note",
+      "description": "A sheet of white paper taped to the wall, tilted about a degree, holding one review.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-note\"><span class=\"ds-hold\" aria-hidden=\"true\"></span><article><header><a class=\"ds-who\" href=\"#\">Matthew Lymer</a><span class=\"ds-stars\" role=\"img\" aria-label=\"5 out of 5 stars\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg></span></header><p>The end result was crisp and clean.</p><footer>August 2026 · Google review</footer></article></div></div>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-wall{background:#f2f3ef;padding:40px 28px;color:#20242a;font:400 1.0625rem/1.65 \"Barlow\",system-ui,sans-serif}.ds-note{position:relative;background:#fff;padding:44px 28px 28px;box-shadow:0 1px 2px rgba(32,36,42,.08),0 14px 34px rgba(32,36,42,.12);transform:rotate(1.2deg)}.ds-hold{position:absolute;top:-14px;left:50%;width:132px;height:30px;background:#58a8e6;box-shadow:0 1px 0 #7dbcec inset,0 2px 4px rgba(32,36,42,.14);transform:translateX(-50%) rotate(-3deg);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat}.ds-note header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 10px}.ds-who{font:800 1.45rem/1.1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;letter-spacing:.01em;color:#20242a;text-decoration:none}.ds-who:hover{text-decoration:underline;color:#2f5d4a}.ds-stars{display:inline-flex;gap:3px}.ds-stars svg{width:15px;height:15px;fill:#20242a}.ds-note p{margin:0 0 .75em}.ds-note footer{font:600 .85rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#4a5049}"
+    },
+    {
+      "name": "Painted band with review on the cut line",
+      "kind": "custom",
+      "refersTo": "painted-band",
+      "description": "A group: a tape pin holds a muted paint-chip band; reviews hang as prose off a 1px ink cut line.",
+      "html": "<section class=\"ds-group\"><span class=\"ds-pin\" aria-hidden=\"true\"></span><div class=\"ds-band\"><h2>Condo and apartment painting reviews</h2><p>One-bedroom repaints and units turned over between tenants.</p><a href=\"#\">Condo painting in Toronto</a></div><div class=\"ds-list\"><article class=\"ds-review\"><header><a class=\"ds-who\" href=\"#\">France Lebel</a><span class=\"ds-stars\" role=\"img\" aria-label=\"5 out of 5 stars\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg><svg viewBox=\"0 0 24 24\"><path d=\"M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z\"/></svg></span></header><p>They did exceptional work.</p><footer>May 2026 · Google review</footer></article></div></section>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-group{position:relative;display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);border-top:2px solid #20242a;background:#f2f3ef;color:#20242a;font:400 1.0625rem/1.65 \"Barlow\",system-ui,sans-serif}.ds-pin{position:absolute;top:-12px;left:22px;width:96px;height:26px;background:#58a8e6;box-shadow:0 1px 0 #7dbcec inset,0 2px 4px rgba(32,36,42,.14);transform:rotate(-4deg);z-index:1;-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M8 0V100H1L3 90 0 80 3 70 1 60 4 50 1 40 3 30 0 20 3 10 1 0Z'/%3E%3C/svg%3E\") left/8px 100% no-repeat,linear-gradient(#000 0 0) center/calc(100% - 15px) 100% no-repeat,url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 100' preserveAspectRatio='none'%3E%3Cpath d='M0 0V100H7L5 90 8 80 5 70 7 60 4 50 7 40 5 30 8 20 5 10 7 0Z'/%3E%3C/svg%3E\") right/8px 100% no-repeat}.ds-band{background:#cdd6d8;padding:48px 24px 32px}.ds-band h2{font:800 1.8rem/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;margin:0 0 .5em}.ds-band p{margin:0 0 16px}.ds-band a{font:600 1rem/1.3 \"Barlow Condensed\",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#20242a}.ds-band a:hover{color:#2f5d4a}.ds-list{border-left:1px solid #20242a;padding:8px 0 24px 32px}.ds-review{padding:34px 0;max-width:68ch}.ds-review header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 10px}.ds-who{font:800 1.45rem/1.1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;color:#20242a;text-decoration:none}.ds-who:hover{text-decoration:underline}.ds-stars{display:inline-flex;gap:3px}.ds-stars svg{width:15px;height:15px;fill:#20242a}.ds-review p{margin:0 0 .75em}.ds-review footer{font:600 .85rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#4a5049}"
+    },
+    {
+      "name": "Header with 24-mark review index",
+      "kind": "nav",
+      "refersTo": "index-mark",
+      "description": "Sticky header: logo, a tape-measure row of ticks (one per review; the one in view turns tape blue), and a small swatch.",
+      "html": "<header class=\"ds-top\"><strong class=\"ds-logo\">HPP</strong><div class=\"ds-idx\"><span>24 reviews</span><ol><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\" aria-current=\"true\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li><li><a href=\"#\"></a></li></ol></div><a class=\"ds-swatch-sm\" href=\"#\">Get a quote</a></header>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-top{display:flex;align-items:center;gap:24px;padding:10px 24px;background:rgba(242,243,239,.94);border-bottom:1px solid rgba(32,36,42,.12)}.ds-logo{font:800 1.4rem/1 \"Barlow Condensed\",sans-serif;color:#20242a}.ds-idx{flex:1;display:flex;align-items:center;justify-content:center;gap:6px}.ds-idx span{font:600 .8rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#4a5049;white-space:nowrap}.ds-idx ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:4px}.ds-idx a{display:block;width:6px;height:18px;background:rgba(32,36,42,.16);transition:background .25s,height .25s cubic-bezier(.16,1,.3,1)}.ds-idx li:nth-child(5n) a{height:24px}.ds-idx a:hover{background:#4a5049}.ds-idx a[aria-current=\"true\"]{background:#58a8e6;height:28px}.ds-swatch-sm{color:#fff;text-decoration:none;font:600 .9rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.75em 1em;background:#2f5d4a;outline:1px solid rgba(255,255,255,.22);outline-offset:-5px;box-shadow:0 2px 6px rgba(32,36,42,.18)}.ds-swatch-sm:hover{background:#264d3d}.ds-swatch-sm:focus-visible{outline:3px solid #58a8e6;outline-offset:3px}"
+    },
+    {
+      "name": "Drop-cloth footer",
+      "kind": "custom",
+      "refersTo": "drop-cloth-footer",
+      "description": "The canvas close: woven drop-cloth texture, the closing heading and the swatch.",
+      "html": "<footer class=\"ds-cloth\"><h2>Want your walls on this list?</h2><p>Tell us about the room, the condo or the house.</p><a class=\"ds-swatch\" href=\"#\">Get a painting quote</a></footer>",
+      "css": "@font-face{font-family:\"Barlow Condensed\";font-weight:600;src:url(\"fonts/barlow-condensed-600-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow Condensed\";font-weight:800;src:url(\"fonts/barlow-condensed-800-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Barlow\";font-weight:400;src:url(\"fonts/barlow-400-latin.woff2\") format(\"woff2\")}@font-face{font-family:\"Permanent Marker\";font-weight:400;src:url(\"fonts/permanent-marker-400-latin.woff2\") format(\"woff2\")}.ds-cloth{background-color:#d8d0bf;color:#3a362e;padding:56px 32px 40px;font:400 1.0625rem/1.65 \"Barlow\",system-ui,sans-serif;background-image:repeating-linear-gradient(0deg,rgba(58,54,46,.05) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 1px,transparent 1px 3px)}.ds-cloth h2{font:800 2.6rem/1 \"Barlow Condensed\",sans-serif;text-transform:uppercase;margin:0 0 .35em;color:#20242a}.ds-cloth p{margin:0 0 24px}.ds-swatch{display:inline-flex;color:#fff;text-decoration:none;font:600 1.3rem/1 \"Barlow Condensed\",sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.95em 1.4em;background:linear-gradient(#264d3d,#264d3d) left/0% 100% no-repeat,#2f5d4a;outline:1px solid rgba(255,255,255,.22);outline-offset:-5px;box-shadow:0 2px 6px rgba(32,36,42,.18);transition:background-size .45s cubic-bezier(.16,1,.3,1)}.ds-swatch:hover{background-size:100% 100%}.ds-swatch:focus-visible{outline:3px solid #58a8e6;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Blue Tape on a Primed Wall",
+    "overview": "**Creative North Star: \"Blue Tape on a Primed Wall\"**\n\nThe page is a freshly primed wall in a room mid-job. Reviews hang on it the way a painter tapes notes up: torn strips of blue painter's tape hold the paper, label the sections and carry the rating. One deep green swatch is painted straight onto the wall, and that swatch is the quote button. At the bottom the wall gives way to a canvas drop cloth, where the closing call and the footer sit. Everything is square-cut and straight; the only angles are the small tilts of taped paper and tape.\n\nDensity is a reading page, not a gallery. Reviews run as one column of prose that hangs off a single vertical ink line (the cut line), each group beside its own painted colour band. Type is a working pair: condensed industrial caps for everything you scan (headings, names, buttons, dates) and a plain humanist sans for everything you read. A marker hand appears only on tape, as if written on it. The system rejects the contractor default of white cards with gold stars in a grid: stars are small, ink-coloured and never gold, and reviews are not boxed.",
+    "keyCharacteristics": [
+      "A cool off-white wall with wide, faint roller laps as the ground.",
+      "Painter's-tape blue, with torn ends, is the only label and holder material.",
+      "One painted green swatch is the single primary action.",
+      "Square corners everywhere; tilt comes only from taped paper (about 1 degree) and tape (1.5 to 4 degrees).",
+      "Condensed caps to scan, Barlow to read, Permanent Marker only on tape.",
+      "Canvas drop cloth closes the page."
+    ],
+    "rules": [
+      {
+        "name": "The One Swatch Rule",
+        "body": "Deep Swatch Green fills only the quote action. No other button, band or surface is painted green.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tape Is Blue Rule",
+        "body": "Painter's Tape Blue appears only as tape, as the current index mark, and as the focus and selection colour. It is never a text colour or a background block.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Gold Rule",
+        "body": "Stars are 15px and Charcoal Ink. The rating is carried by words on tape (\"5 out of 5 · 24 Google reviews\"), not by gold stars.",
+        "section": "colors"
+      },
+      {
+        "name": "The Marker Only On Tape Rule",
+        "body": "Permanent Marker is used for text written on a tape strip and nowhere else.",
+        "section": "typography"
+      },
+      {
+        "name": "The Scan In Caps, Read In Barlow Rule",
+        "body": "Everything a visitor scans (headings, names, dates, buttons, links in bands) is Barlow Condensed uppercase; every sentence a visitor reads is Barlow in sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Only Stuck-On Things Lift Rule",
+        "body": "A shadow means an object is stuck to the wall (paper, tape, the swatch). Bands, reviews and text never take a shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Torn Ends Rule",
+        "body": "Tape is the only shape with a ragged edge. Its ends are cut by an SVG mask (`--torn` and `--torn-r`): an 8px-wide zigzag polygon on the left and its mirror on the right, stretched to the strip's height, with a solid centre of `calc(100% - 15px)`.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do hold and label things with tape: torn ends, Painter's Tape Blue, marker text, a small tilt (1.5 to 4 degrees).",
+      "Do make the quote action the painted swatch, and keep it the only green fill.",
+      "Do keep every corner square (0px) and every non-tape edge straight.",
+      "Do set scanned text in Barlow Condensed caps and read text in Barlow, with reviews at max 68ch.",
+      "Do hang reviews as prose off a 1px ink cut line, separated by 14% ink dividers.",
+      "Do give each group its own muted paint-chip band and a tape pin.",
+      "Do keep motion to one press-and-reveal per group on `cubic-bezier(.16,1,.3,1)`, and switch it off under `prefers-reduced-motion`.",
+      "Do use Painter's Tape Blue for focus rings (3px, 3px offset)."
+    ],
+    "donts": [
+      "Don't box reviews as white cards in a grid or show gold stars; that is the contractor default this world refuses.",
+      "Don't use Permanent Marker anywhere but on tape.",
+      "Don't round corners or use pill buttons.",
+      "Don't add a second filled button; the call is a plain caps link with an icon.",
+      "Don't give shadows to bands, reviews or text; only notes, tape and the swatch lift off the wall.",
+      "Don't put a label or kicker above a heading; each section is named by its own heading, and tape holds the band."
+    ]
+  }
+}
